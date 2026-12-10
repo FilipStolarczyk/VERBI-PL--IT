@@ -1,0 +1,1 @@
+let verbs=[];let i=0;fetch("verbs.json").then(r=>r.json()).then(d=>{verbs=d;load();});function load(){pl.textContent=verbs[i].polish;it.textContent="";}function showAnswer(){it.textContent=verbs[i].italian;}function nextCard(){i=(i+1)%verbs.length;load();}if('serviceWorker' in navigator){navigator.serviceWorker.register('service-worker.js');}
